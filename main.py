@@ -3,9 +3,6 @@ from product_manager import ProductManager
 
 manager = ProductManager()
 
-manager.add_product(Product("Laptop", 1200, 5))
-manager.add_product(Product("Phone", 800, 10))
-manager.add_product(Product("Headphones", 150, 20))
-
-manager.display_products()
-manager.total_inventory_value()
+manager.add_product(Product("Gaming Laptop", 1500, 3))
+manager.add_product(Product("Smartphone", 900, 8))
+manager.add_product(Product("Wireless Headphones", 200, 15))
